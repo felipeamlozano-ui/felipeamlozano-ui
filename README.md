@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>Olá! Eu sou o Felipe Lozano 👋</h1>
+  <h1>Olá! Eu sou o Felipe Lozano </h1>
   <p>
     <strong>Desenvolvedor Full-Stack & Sistemas</strong> • Guaranésia, MG 🇧🇷<br/>
     Construindo aplicações web, ferramentas de alta performance em <strong>Rust</strong>, plataformas com <strong>IA</strong> e jogos 2D.
@@ -17,16 +17,16 @@
 
 ---
 
-### 🚀 Sobre Mim
+### Sobre Mim
 
-- 🔭 Desenvolvendo projetos com foco em **Python (Django)**, **Rust**, **JavaScript/TypeScript** e **Flutter**
-- 🧠 Explorando **IA aplicada** (RAG, MCP servers, integração com LLMs) e otimização de sistemas
-- 🎮 Entusiasta de desenvolvimento de jogos 2D (Pygame, Web & Rust)
-- 🌱 Em constante evolução, transformando ideias e estudos em projetos completos
+- Desenvolvendo projetos com foco em **Python (Django)**, **Rust**, **JavaScript/TypeScript** e **Flutter**
+- Explorando **IA aplicada** (RAG, MCP servers, integração com LLMs) e otimização de sistemas
+- Entusiasta de desenvolvimento de jogos 2D (Pygame, Web & Rust)
+  Em constante evolução, transformando ideias e estudos em projetos completos
 
 ---
 
-### ⭐ Projetos em Destaque
+### Projetos em Destaque
 
 | Projeto | Descrição | Stack |
 |---|---|---|
