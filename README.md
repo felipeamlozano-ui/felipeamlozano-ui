@@ -39,7 +39,7 @@
 
 ---
 
-### 🛠️ Tecnologias & Ferramentas
+### Tecnologias & Ferramentas
 
 <p align="center">
   <img src="https://img.shields.io/badge/-Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust"/>
@@ -60,7 +60,7 @@
 
 ---
 
-### 📊 Estatísticas no GitHub
+### Estatísticas no GitHub
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=felipeamlozano-ui&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats"/>
